@@ -196,7 +196,7 @@ int main()
     AffineConstraints<double> cm;
     cm.close();
 
-    VectorTools::project(dof_handler, cm, quadrature, 
+    VectorTools::project(mapping, dof_handler, cm, quadrature, 
                          Solution<dim>(), solution);
     //-------------------------------------------------------------------------//
 
@@ -225,7 +225,7 @@ int main()
                                                          solution_enriched,
                                                          mapping);
 
-    VectorTools::project(dof_handler, cm, quadrature, 
+    VectorTools::project(mapping, dof_handler, cm, quadrature, 
                          fe_function_enriched, projection_from_enriched);
     //-------------------------------------------------------------------------//
 
