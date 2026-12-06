@@ -9,8 +9,10 @@ include_directories(include)
 
 add_library(radial SHARED)
 add_subdirectory(src/recovery)
+add_subdirectory(src/estimation)
 deal_ii_setup_target(radial)
 
 add_subdirectory(tests/recovery)
+add_subdirectory(tests/estimation)
 
 add_subdirectory(examples)
